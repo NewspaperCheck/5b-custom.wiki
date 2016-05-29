@@ -4,11 +4,11 @@
 02: Ice Cube
 03: Match
 04: Pencil
-05: 
-06: 
-07: 
-08: 
-09: 
+05: Bubble
+06: Lego Brick
+07: Waffle
+08: Tune
+09: []
 10: 
 11: 
 12: 
