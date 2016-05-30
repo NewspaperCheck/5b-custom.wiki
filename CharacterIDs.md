@@ -1,102 +1,102 @@
 ```
-00: Ruby
-01: Book
-02: Ice Cube
-03: Match
-04: Pencil
-05: Bubble
-06: Lego Brick
-07: Waffle
-08: Tune
-09: 
-10: 
-11: 
-12: 
-13: 
-14: 
-15: 
-16: 
-17: 
-18: 
-19: 
-20: 
-21: 
-22: 
-23: 
-24: 
-25: 
-26: 
-27: 
-28: 
-29: 
-30: 
-31: 
-32: 
-33: 
-34: 
-35: l-powered overy er
-36: Hanc Rec Cent
-37: 
-38: 
-39: 
-40: 
-41: 
-42: 
-43: 
-44: 
-45: 
-46: 
-47: 
-48: 
-49: 
-50: 
-51: 
-52: 
-53: 
-54: 
-55: 
-56: 
-57: 
-58: 
-59: 
-60: 
-61: 
-62: 
-63: 
-64: 
-65: 
-66: 
-67: 
-68: 
-69: 
-70: 
-71: 
-72: 
-73: 
-74: 
-75: 
-76: 
-77: 
-78: 
-79: 
-80: 
-81: 
-82: 
-83: 
-84: 
-85: 
-86: 
-87: 
-88: 
-89: 
-90: 
-91: 
-92: 
-93: 
-94: 
-95: 
-96: 
-97: 
-98: 
-99: 
+00 = Ruby
+01 = Book
+02 = Ice Cube
+03 = Match
+04 = Pencil
+05 = Bubble
+06 = Lego Brick
+07 = Waffle
+08 = Tune
+09 = 
+10 = 
+11 = 
+12 = 
+13 = 
+14 = 
+15 = 
+16 = 
+17 = 
+18 = 
+19 = 
+20 = 
+21 = 
+22 = 
+23 = 
+24 = 
+25 = 
+26 = 
+27 = 
+28 = 
+29 = 
+30 = 
+31 = 
+32 = 
+33 = 
+34 = 
+35 = HPRC Crank
+36 = HPRC Slot
+37 = Square Wood Box
+38 = Square Metal Box
+39 = Short Platform
+40 = Spike Ball
+41 = Rectangular Cardboard Box
+42 = Companion Cube
+43 = Rusty Spike Trap
+44 = Angry Purple Box Monster
+45 = Spinning Saw
+46 = Small Spike Ball
+47 = Doric Column
+48 = Long Platform
+49 = Shuriken
+50 = Green Slime Monster
+51 = Slimy Short Platform
+52 = Yellow Long Platform
+53 = Green Vertical Plastic Box
+54 = Blue Horizontal Plastic Box
+55 = Scrolling Spike Wall
+56 = 
+57 = 
+58 = 
+59 = 
+60 = 
+61 = 
+62 = 
+63 = 
+64 = 
+65 = 
+66 = 
+67 = 
+68 = 
+69 = 
+70 = 
+71 = 
+72 = 
+73 = 
+74 = 
+75 = 
+76 = 
+77 = 
+78 = 
+79 = 
+80 = 
+81 = 
+82 = 
+83 = 
+84 = 
+85 = 
+86 = 
+87 = 
+88 = 
+89 = 
+90 = 
+91 = 
+92 = 
+93 = 
+94 = 
+95 = 
+96 = 
+97 = 
+98 = 
+99 = 
 ```
